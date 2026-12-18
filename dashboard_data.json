@@ -1,10 +1,10 @@
 {
-    "last_update": "17.12.2026 23:24",
+    "last_update": "18.12.2026 04:01",
     "summary": {
         "wb_stocks": 1064,
         "ozon_stocks": 0,
         "total_stocks": 2233,
-        "total_sales_today": 10286,
+        "total_sales_today": 624,
         "wb_stocks_fbo": 1064,
         "wb_stocks_fbs": 1169,
         "ozon_stocks_fbo": 0,
@@ -1215,26 +1215,78 @@
                 ],
                 "datasets": [
                     {
-                        "label": "SF2500",
+                        "label": "SF0125",
                         "data": [
                             0,
-                            6,
+                            0,
+                            0,
+                            240,
+                            1,
+                            0,
+                            92,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            336,
+                            82,
+                            40,
+                            30,
+                            38,
+                            18
+                        ],
+                        "backgroundColor": "#614701",
+                        "borderColor": "#1a1a1a",
+                        "borderWidth": 1
+                    },
+                    {
+                        "label": "SF0250",
+                        "data": [
+                            1,
+                            29,
+                            1,
+                            67,
+                            0,
+                            0,
+                            0,
+                            0,
+                            31,
+                            0,
+                            0,
+                            166,
+                            231,
+                            0,
+                            43,
+                            30,
+                            29,
+                            14
+                        ],
+                        "backgroundColor": "#80651b",
+                        "borderColor": "#1a1a1a",
+                        "borderWidth": 1
+                    },
+                    {
+                        "label": "SF0500",
+                        "data": [
+                            0,
+                            0,
+                            0,
+                            59,
+                            0,
+                            1,
+                            31,
+                            3,
                             5,
+                            12,
                             0,
-                            0,
-                            0,
-                            0,
-                            0,
-                            0,
-                            0,
-                            0,
-                            6,
-                            0,
-                            0,
-                            7,
-                            0,
-                            0,
-                            0
+                            54,
+                            123,
+                            23,
+                            2,
+                            20,
+                            10,
+                            8
                         ],
                         "backgroundColor": "#b38c24",
                         "borderColor": "#1a1a1a",
@@ -1267,32 +1319,6 @@
                         "borderWidth": 1
                     },
                     {
-                        "label": "SF0250",
-                        "data": [
-                            1,
-                            29,
-                            1,
-                            67,
-                            0,
-                            0,
-                            0,
-                            0,
-                            31,
-                            0,
-                            0,
-                            166,
-                            231,
-                            0,
-                            43,
-                            30,
-                            29,
-                            14
-                        ],
-                        "backgroundColor": "#80651b",
-                        "borderColor": "#1a1a1a",
-                        "borderWidth": 1
-                    },
-                    {
                         "label": "SM0125",
                         "data": [
                             71,
@@ -1319,58 +1345,6 @@
                         "borderWidth": 1
                     },
                     {
-                        "label": "SF0500",
-                        "data": [
-                            0,
-                            0,
-                            0,
-                            59,
-                            0,
-                            1,
-                            31,
-                            3,
-                            5,
-                            12,
-                            0,
-                            54,
-                            123,
-                            23,
-                            2,
-                            20,
-                            10,
-                            8
-                        ],
-                        "backgroundColor": "#b38c24",
-                        "borderColor": "#1a1a1a",
-                        "borderWidth": 1
-                    },
-                    {
-                        "label": "SF0125",
-                        "data": [
-                            0,
-                            0,
-                            0,
-                            240,
-                            1,
-                            0,
-                            92,
-                            0,
-                            0,
-                            0,
-                            0,
-                            0,
-                            336,
-                            82,
-                            40,
-                            30,
-                            38,
-                            18
-                        ],
-                        "backgroundColor": "#614701",
-                        "borderColor": "#1a1a1a",
-                        "borderWidth": 1
-                    },
-                    {
                         "label": "SM0250",
                         "data": [
                             0,
@@ -1393,6 +1367,32 @@
                             0
                         ],
                         "backgroundColor": "#78011b",
+                        "borderColor": "#1a1a1a",
+                        "borderWidth": 1
+                    },
+                    {
+                        "label": "SF2500",
+                        "data": [
+                            0,
+                            6,
+                            5,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            6,
+                            0,
+                            0,
+                            7,
+                            0,
+                            0,
+                            0
+                        ],
+                        "backgroundColor": "#b38c24",
                         "borderColor": "#1a1a1a",
                         "borderWidth": 1
                     }
@@ -1470,8 +1470,81 @@
     "period_data": {
         "today": {
             "wb": {
-                "revenue": 10286,
-                "orders_count": 13,
+                "revenue": 624,
+                "orders_count": 1,
+                "sales_by_warehouse": [
+                    {
+                        "name": "Склад WB РФ",
+                        "warehouseType": "Склад продавца",
+                        "count": 1,
+                        "revenue": 624,
+                        "by_product": [
+                            {
+                                "article": "SF0125",
+                                "count": 1,
+                                "revenue": 624
+                            }
+                        ],
+                        "source": "fbs"
+                    }
+                ],
+                "sales_by_region": [
+                    {
+                        "name": "Оренбургская область",
+                        "count": 1,
+                        "revenue": 624
+                    }
+                ],
+                "sales_by_product": [
+                    {
+                        "article": "SF0125",
+                        "count": 1,
+                        "revenue": 624,
+                        "by_warehouse": [
+                            {
+                                "name": "Склад WB РФ",
+                                "warehouseType": "Склад продавца",
+                                "count": 1,
+                                "revenue": 624,
+                                "source": "fbs"
+                            }
+                        ]
+                    }
+                ],
+                "revenue_fbs": 624,
+                "revenue_unknown_source": 0,
+                "revenue_marketplace": 0,
+                "orders_count_fbs": 1,
+                "orders_count_unknown_source": 0,
+                "orders_count_marketplace": 0,
+                "orders_by_product_fbs": [],
+                "orders_by_warehouse_fbs": [],
+                "fbs_placed_orders_count": 0,
+                "fbs_orders_metric": "placed_assembly_tasks",
+                "consumption_by_product_fbs": [],
+                "redemptions_revenue": 0,
+                "redemptions_count": 0,
+                "consumption_by_product": [],
+                "consumption_as_of": "2026-12-18T04:01:41.659845"
+            },
+            "ozon": {
+                "revenue": 0,
+                "orders_count": 0,
+                "sales_by_warehouse": [],
+                "sales_by_region": [],
+                "sales_by_product": [],
+                "revenue_marketplace": 0,
+                "revenue_fbs": 0,
+                "orders_count_marketplace": 0,
+                "orders_count_fbs": 0,
+                "redemptions_revenue": 0,
+                "redemptions_count": 0
+            }
+        },
+        "yesterday": {
+            "wb": {
+                "revenue": 9662,
+                "orders_count": 12,
                 "sales_by_warehouse": [
                     {
                         "name": "Склад WB РФ",
@@ -1500,13 +1573,13 @@
                     {
                         "name": "Склад WB РФ",
                         "warehouseType": "Склад продавца",
-                        "count": 4,
-                        "revenue": 2891,
+                        "count": 3,
+                        "revenue": 2267,
                         "by_product": [
                             {
                                 "article": "SF0125",
-                                "count": 3,
-                                "revenue": 1872
+                                "count": 2,
+                                "revenue": 1248
                             },
                             {
                                 "article": "SF0250",
@@ -1557,11 +1630,6 @@
                         "name": "Московская область",
                         "count": 1,
                         "revenue": 624
-                    },
-                    {
-                        "name": "Оренбургская область",
-                        "count": 1,
-                        "revenue": 624
                     }
                 ],
                 "sales_by_product": [
@@ -1588,8 +1656,8 @@
                     },
                     {
                         "article": "SF0125",
-                        "count": 6,
-                        "revenue": 3744,
+                        "count": 5,
+                        "revenue": 3120,
                         "by_warehouse": [
                             {
                                 "name": "Склад WB РФ",
@@ -1601,8 +1669,8 @@
                             {
                                 "name": "Склад WB РФ",
                                 "warehouseType": "Склад продавца",
-                                "count": 3,
-                                "revenue": 1872,
+                                "count": 2,
+                                "revenue": 1248,
                                 "source": "fbs"
                             }
                         ]
@@ -1622,10 +1690,10 @@
                         ]
                     }
                 ],
-                "revenue_fbs": 2891,
+                "revenue_fbs": 2267,
                 "revenue_unknown_source": 0,
                 "revenue_marketplace": 7395,
-                "orders_count_fbs": 4,
+                "orders_count_fbs": 3,
                 "orders_count_unknown_source": 0,
                 "orders_count_marketplace": 9,
                 "orders_by_product_fbs": [
@@ -1775,485 +1843,7 @@
                         ]
                     }
                 ],
-                "consumption_as_of": "2026-12-17T23:24:16.393510"
-            },
-            "ozon": {
-                "revenue": 0,
-                "orders_count": 0,
-                "sales_by_warehouse": [],
-                "sales_by_region": [],
-                "sales_by_product": [],
-                "revenue_marketplace": 0,
-                "revenue_fbs": 0,
-                "orders_count_marketplace": 0,
-                "orders_count_fbs": 0,
-                "redemptions_revenue": 0,
-                "redemptions_count": 0
-            }
-        },
-        "yesterday": {
-            "wb": {
-                "revenue": 12391.95,
-                "orders_count": 14,
-                "sales_by_warehouse": [
-                    {
-                        "name": "Склад WB РФ",
-                        "warehouseType": "Склад продавца",
-                        "count": 11,
-                        "revenue": 8398,
-                        "by_product": [
-                            {
-                                "article": "SF0125",
-                                "count": 9,
-                                "revenue": 5064
-                            },
-                            {
-                                "article": "SF0250",
-                                "count": 1,
-                                "revenue": 1019
-                            },
-                            {
-                                "article": "SM0125",
-                                "count": 1,
-                                "revenue": 2315
-                            }
-                        ],
-                        "source": "fbs"
-                    },
-                    {
-                        "name": "Склад WB РФ",
-                        "warehouseType": "Склад WB",
-                        "count": 2,
-                        "revenue": 3402,
-                        "by_product": [
-                            {
-                                "article": "SF0250",
-                                "count": 1,
-                                "revenue": 1019
-                            },
-                            {
-                                "article": "SF0500",
-                                "count": 1,
-                                "revenue": 2383
-                            }
-                        ],
-                        "source": "fbw"
-                    },
-                    {
-                        "name": "СЦ Ереван",
-                        "warehouseType": "Склад WB",
-                        "count": 1,
-                        "revenue": 591.95,
-                        "by_product": [
-                            {
-                                "article": "SF0125",
-                                "count": 1,
-                                "revenue": 591.95
-                            }
-                        ],
-                        "source": "fbw"
-                    }
-                ],
-                "sales_by_region": [
-                    {
-                        "name": "Москва",
-                        "count": 3,
-                        "revenue": 5717
-                    },
-                    {
-                        "name": "Республика Башкортостан",
-                        "count": 1,
-                        "revenue": 1019
-                    },
-                    {
-                        "name": "Лорийская область",
-                        "count": 1,
-                        "revenue": 591.95
-                    },
-                    {
-                        "name": "Приморский край",
-                        "count": 1,
-                        "revenue": 591
-                    },
-                    {
-                        "name": "Тюменская область",
-                        "count": 1,
-                        "revenue": 591
-                    },
-                    {
-                        "name": "Ростовская область",
-                        "count": 1,
-                        "revenue": 591
-                    },
-                    {
-                        "name": "Волгоградская область",
-                        "count": 1,
-                        "revenue": 591
-                    },
-                    {
-                        "name": "Красноярский край",
-                        "count": 1,
-                        "revenue": 540
-                    },
-                    {
-                        "name": "Кемеровская область",
-                        "count": 1,
-                        "revenue": 540
-                    },
-                    {
-                        "name": "Чувашская Республика",
-                        "count": 1,
-                        "revenue": 540
-                    },
-                    {
-                        "name": "Санкт-Петербург",
-                        "count": 1,
-                        "revenue": 540
-                    },
-                    {
-                        "name": "Свердловская область",
-                        "count": 1,
-                        "revenue": 540
-                    }
-                ],
-                "sales_by_product": [
-                    {
-                        "article": "SF0125",
-                        "count": 10,
-                        "revenue": 5655.95,
-                        "by_warehouse": [
-                            {
-                                "name": "Склад WB РФ",
-                                "warehouseType": "Склад продавца",
-                                "count": 9,
-                                "revenue": 5064,
-                                "source": "fbs"
-                            },
-                            {
-                                "name": "СЦ Ереван",
-                                "warehouseType": "Склад WB",
-                                "count": 1,
-                                "revenue": 591.95,
-                                "source": "fbw"
-                            }
-                        ]
-                    },
-                    {
-                        "article": "SF0500",
-                        "count": 1,
-                        "revenue": 2383,
-                        "by_warehouse": [
-                            {
-                                "name": "Склад WB РФ",
-                                "warehouseType": "Склад WB",
-                                "count": 1,
-                                "revenue": 2383,
-                                "source": "fbw"
-                            }
-                        ]
-                    },
-                    {
-                        "article": "SM0125",
-                        "count": 1,
-                        "revenue": 2315,
-                        "by_warehouse": [
-                            {
-                                "name": "Склад WB РФ",
-                                "warehouseType": "Склад продавца",
-                                "count": 1,
-                                "revenue": 2315,
-                                "source": "fbs"
-                            }
-                        ]
-                    },
-                    {
-                        "article": "SF0250",
-                        "count": 2,
-                        "revenue": 2038,
-                        "by_warehouse": [
-                            {
-                                "name": "Склад WB РФ",
-                                "warehouseType": "Склад продавца",
-                                "count": 1,
-                                "revenue": 1019,
-                                "source": "fbs"
-                            },
-                            {
-                                "name": "Склад WB РФ",
-                                "warehouseType": "Склад WB",
-                                "count": 1,
-                                "revenue": 1019,
-                                "source": "fbw"
-                            }
-                        ]
-                    }
-                ],
-                "revenue_fbs": 8398,
-                "revenue_unknown_source": 0,
-                "revenue_marketplace": 3993.9500000000007,
-                "orders_count_fbs": 11,
-                "orders_count_unknown_source": 0,
-                "orders_count_marketplace": 3,
-                "orders_by_product_fbs": [
-                    {
-                        "article": "SF0125",
-                        "count": 14,
-                        "revenue": 0,
-                        "by_warehouse": [
-                            {
-                                "name": "Москва",
-                                "count": 7,
-                                "revenue": 0,
-                                "source": "fbs"
-                            },
-                            {
-                                "name": "Тюмень",
-                                "count": 5,
-                                "revenue": 0,
-                                "source": "fbs"
-                            },
-                            {
-                                "name": "СПБ",
-                                "count": 1,
-                                "revenue": 0,
-                                "source": "fbs"
-                            },
-                            {
-                                "name": "Тверь",
-                                "count": 1,
-                                "revenue": 0,
-                                "source": "fbs"
-                            }
-                        ]
-                    },
-                    {
-                        "article": "SF0250",
-                        "count": 2,
-                        "revenue": 0,
-                        "by_warehouse": [
-                            {
-                                "name": "Тюмень",
-                                "count": 2,
-                                "revenue": 0,
-                                "source": "fbs"
-                            }
-                        ]
-                    },
-                    {
-                        "article": "SM0125",
-                        "count": 1,
-                        "revenue": 0,
-                        "by_warehouse": [
-                            {
-                                "name": "Москва",
-                                "count": 1,
-                                "revenue": 0,
-                                "source": "fbs"
-                            }
-                        ]
-                    }
-                ],
-                "orders_by_warehouse_fbs": [
-                    {
-                        "name": "Москва",
-                        "count": 8,
-                        "revenue": 0,
-                        "by_product": [
-                            {
-                                "article": "SF0125",
-                                "count": 7,
-                                "revenue": 0
-                            },
-                            {
-                                "article": "SM0125",
-                                "count": 1,
-                                "revenue": 0
-                            }
-                        ],
-                        "source": "fbs"
-                    },
-                    {
-                        "name": "Тюмень",
-                        "count": 7,
-                        "revenue": 0,
-                        "by_product": [
-                            {
-                                "article": "SF0125",
-                                "count": 5,
-                                "revenue": 0
-                            },
-                            {
-                                "article": "SF0250",
-                                "count": 2,
-                                "revenue": 0
-                            }
-                        ],
-                        "source": "fbs"
-                    },
-                    {
-                        "name": "СПБ",
-                        "count": 1,
-                        "revenue": 0,
-                        "by_product": [
-                            {
-                                "article": "SF0125",
-                                "count": 1,
-                                "revenue": 0
-                            }
-                        ],
-                        "source": "fbs"
-                    },
-                    {
-                        "name": "Тверь",
-                        "count": 1,
-                        "revenue": 0,
-                        "by_product": [
-                            {
-                                "article": "SF0125",
-                                "count": 1,
-                                "revenue": 0
-                            }
-                        ],
-                        "source": "fbs"
-                    }
-                ],
-                "fbs_placed_orders_count": 17,
-                "fbs_orders_metric": "placed_assembly_tasks",
-                "consumption_by_product_fbs": [
-                    {
-                        "article": "SF0125",
-                        "count": 14,
-                        "revenue": 0,
-                        "by_warehouse": [
-                            {
-                                "name": "Москва",
-                                "count": 7,
-                                "revenue": 0,
-                                "source": "fbs"
-                            },
-                            {
-                                "name": "Тюмень",
-                                "count": 5,
-                                "revenue": 0,
-                                "source": "fbs"
-                            },
-                            {
-                                "name": "СПБ",
-                                "count": 1,
-                                "revenue": 0,
-                                "source": "fbs"
-                            },
-                            {
-                                "name": "Тверь",
-                                "count": 1,
-                                "revenue": 0,
-                                "source": "fbs"
-                            }
-                        ]
-                    },
-                    {
-                        "article": "SF0250",
-                        "count": 2,
-                        "revenue": 0,
-                        "by_warehouse": [
-                            {
-                                "name": "Тюмень",
-                                "count": 2,
-                                "revenue": 0,
-                                "source": "fbs"
-                            }
-                        ]
-                    },
-                    {
-                        "article": "SM0125",
-                        "count": 1,
-                        "revenue": 0,
-                        "by_warehouse": [
-                            {
-                                "name": "Москва",
-                                "count": 1,
-                                "revenue": 0,
-                                "source": "fbs"
-                            }
-                        ]
-                    }
-                ],
-                "redemptions_revenue": 12132.810000000001,
-                "redemptions_count": 14,
-                "consumption_by_product": [
-                    {
-                        "article": "SF0125",
-                        "count": 7,
-                        "revenue": 0,
-                        "by_warehouse": [
-                            {
-                                "name": "Склад WB РФ",
-                                "count": 6,
-                                "revenue": 0,
-                                "source": "fbs"
-                            },
-                            {
-                                "name": "Склад WB РФ",
-                                "count": 1,
-                                "revenue": 0,
-                                "source": "fbw"
-                            }
-                        ]
-                    },
-                    {
-                        "article": "SF0250",
-                        "count": 4,
-                        "revenue": 0,
-                        "by_warehouse": [
-                            {
-                                "name": "Склад WB РФ",
-                                "count": 4,
-                                "revenue": 0,
-                                "source": "fbw"
-                            }
-                        ]
-                    },
-                    {
-                        "article": "SFS050",
-                        "count": 1,
-                        "revenue": 0,
-                        "by_warehouse": [
-                            {
-                                "name": "Склад WB РФ",
-                                "count": 1,
-                                "revenue": 0,
-                                "source": "fbw"
-                            }
-                        ]
-                    },
-                    {
-                        "article": "SM0500",
-                        "count": 1,
-                        "revenue": 0,
-                        "by_warehouse": [
-                            {
-                                "name": "Склад WB РФ",
-                                "count": 1,
-                                "revenue": 0,
-                                "source": "fbs"
-                            }
-                        ]
-                    },
-                    {
-                        "article": "SM0125",
-                        "count": 1,
-                        "revenue": 0,
-                        "by_warehouse": [
-                            {
-                                "name": "Склад WB РФ",
-                                "count": 1,
-                                "revenue": 0,
-                                "source": "fbs"
-                            }
-                        ]
-                    }
-                ],
-                "consumption_as_of": "2026-12-17T23:24:16.393510"
+                "consumption_as_of": "2026-12-18T04:01:41.659845"
             },
             "ozon": {
                 "revenue": 0,
@@ -2271,48 +1861,19 @@
         },
         "days_3": {
             "wb": {
-                "revenue": 32928.95,
-                "orders_count": 42,
+                "revenue": 22677.95,
+                "orders_count": 27,
                 "sales_by_warehouse": [
                     {
                         "name": "Склад WB РФ",
-                        "warehouseType": "Склад WB",
-                        "count": 18,
-                        "revenue": 16320,
-                        "by_product": [
-                            {
-                                "article": "SF0250",
-                                "count": 10,
-                                "revenue": 10190
-                            },
-                            {
-                                "article": "SF0125",
-                                "count": 4,
-                                "revenue": 2463
-                            },
-                            {
-                                "article": "SFS050",
-                                "count": 3,
-                                "revenue": 1284
-                            },
-                            {
-                                "article": "SF0500",
-                                "count": 1,
-                                "revenue": 2383
-                            }
-                        ],
-                        "source": "fbw"
-                    },
-                    {
-                        "name": "Склад WB РФ",
                         "warehouseType": "Склад продавца",
-                        "count": 23,
-                        "revenue": 16017,
+                        "count": 15,
+                        "revenue": 11289,
                         "by_product": [
                             {
                                 "article": "SF0125",
-                                "count": 20,
-                                "revenue": 11664
+                                "count": 12,
+                                "revenue": 6936
                             },
                             {
                                 "article": "SF0250",
@@ -2326,6 +1887,35 @@
                             }
                         ],
                         "source": "fbs"
+                    },
+                    {
+                        "name": "Склад WB РФ",
+                        "warehouseType": "Склад WB",
+                        "count": 11,
+                        "revenue": 10797,
+                        "by_product": [
+                            {
+                                "article": "SF0250",
+                                "count": 6,
+                                "revenue": 6114
+                            },
+                            {
+                                "article": "SF0125",
+                                "count": 3,
+                                "revenue": 1872
+                            },
+                            {
+                                "article": "SFS050",
+                                "count": 1,
+                                "revenue": 428
+                            },
+                            {
+                                "article": "SF0500",
+                                "count": 1,
+                                "revenue": 2383
+                            }
+                        ],
+                        "source": "fbw"
                     },
                     {
                         "name": "СЦ Ереван",
@@ -2345,23 +1935,13 @@
                 "sales_by_region": [
                     {
                         "name": "Москва",
-                        "count": 10,
-                        "revenue": 9859
-                    },
-                    {
-                        "name": "Московская область",
-                        "count": 5,
-                        "revenue": 3844
+                        "count": 7,
+                        "revenue": 8412
                     },
                     {
                         "name": "Кировская область",
                         "count": 2,
                         "revenue": 2038
-                    },
-                    {
-                        "name": "Санкт-Петербург",
-                        "count": 3,
-                        "revenue": 1755
                     },
                     {
                         "name": "Ростовская область",
@@ -2374,14 +1954,9 @@
                         "revenue": 1559
                     },
                     {
-                        "name": "Тульская область",
-                        "count": 1,
-                        "revenue": 1019
-                    },
-                    {
-                        "name": "Пермский край",
-                        "count": 1,
-                        "revenue": 1019
+                        "name": "Санкт-Петербург",
+                        "count": 2,
+                        "revenue": 1164
                     },
                     {
                         "name": "Республика Башкортостан",
@@ -2399,6 +1974,11 @@
                         "revenue": 624
                     },
                     {
+                        "name": "Московская область",
+                        "count": 1,
+                        "revenue": 624
+                    },
+                    {
                         "name": "Оренбургская область",
                         "count": 1,
                         "revenue": 624
@@ -2409,34 +1989,44 @@
                         "revenue": 591.95
                     },
                     {
-                        "name": "Иркутская область",
+                        "name": "Приморский край",
                         "count": 1,
                         "revenue": 591
                     },
                     {
-                        "name": "Удмуртская Республика",
+                        "name": "Тюменская область",
                         "count": 1,
                         "revenue": 591
+                    },
+                    {
+                        "name": "Волгоградская область",
+                        "count": 1,
+                        "revenue": 591
+                    },
+                    {
+                        "name": "Красноярский край",
+                        "count": 1,
+                        "revenue": 540
                     }
                 ],
                 "sales_by_product": [
                     {
                         "article": "SF0125",
-                        "count": 25,
-                        "revenue": 14718.95,
+                        "count": 16,
+                        "revenue": 9399.95,
                         "by_warehouse": [
                             {
                                 "name": "Склад WB РФ",
                                 "warehouseType": "Склад продавца",
-                                "count": 20,
-                                "revenue": 11664,
+                                "count": 12,
+                                "revenue": 6936,
                                 "source": "fbs"
                             },
                             {
                                 "name": "Склад WB РФ",
                                 "warehouseType": "Склад WB",
-                                "count": 4,
-                                "revenue": 2463,
+                                "count": 3,
+                                "revenue": 1872,
                                 "source": "fbw"
                             },
                             {
@@ -2450,14 +2040,14 @@
                     },
                     {
                         "article": "SF0250",
-                        "count": 12,
-                        "revenue": 12228,
+                        "count": 8,
+                        "revenue": 8152,
                         "by_warehouse": [
                             {
                                 "name": "Склад WB РФ",
                                 "warehouseType": "Склад WB",
-                                "count": 10,
-                                "revenue": 10190,
+                                "count": 6,
+                                "revenue": 6114,
                                 "source": "fbw"
                             },
                             {
@@ -2499,46 +2089,40 @@
                     },
                     {
                         "article": "SFS050",
-                        "count": 3,
-                        "revenue": 1284,
+                        "count": 1,
+                        "revenue": 428,
                         "by_warehouse": [
                             {
                                 "name": "Склад WB РФ",
                                 "warehouseType": "Склад WB",
-                                "count": 3,
-                                "revenue": 1284,
+                                "count": 1,
+                                "revenue": 428,
                                 "source": "fbw"
                             }
                         ]
                     }
                 ],
-                "revenue_fbs": 16017,
+                "revenue_fbs": 11289,
                 "revenue_unknown_source": 0,
-                "revenue_marketplace": 16911.949999999997,
-                "orders_count_fbs": 23,
+                "revenue_marketplace": 11388.95,
+                "orders_count_fbs": 15,
                 "orders_count_unknown_source": 0,
-                "orders_count_marketplace": 19,
+                "orders_count_marketplace": 12,
                 "orders_by_product_fbs": [
                     {
                         "article": "SF0125",
-                        "count": 27,
+                        "count": 19,
                         "revenue": 0,
                         "by_warehouse": [
                             {
                                 "name": "Москва",
-                                "count": 16,
+                                "count": 11,
                                 "revenue": 0,
                                 "source": "fbs"
                             },
                             {
                                 "name": "Тюмень",
-                                "count": 6,
-                                "revenue": 0,
-                                "source": "fbs"
-                            },
-                            {
-                                "name": "🦊 Fox_КРД",
-                                "count": 3,
+                                "count": 5,
                                 "revenue": 0,
                                 "source": "fbs"
                             },
@@ -2550,6 +2134,12 @@
                             },
                             {
                                 "name": "Тверь",
+                                "count": 1,
+                                "revenue": 0,
+                                "source": "fbs"
+                            },
+                            {
+                                "name": "🦊 Fox_КРД",
                                 "count": 1,
                                 "revenue": 0,
                                 "source": "fbs"
@@ -2586,12 +2176,12 @@
                 "orders_by_warehouse_fbs": [
                     {
                         "name": "Москва",
-                        "count": 17,
+                        "count": 12,
                         "revenue": 0,
                         "by_product": [
                             {
                                 "article": "SF0125",
-                                "count": 16,
+                                "count": 11,
                                 "revenue": 0
                             },
                             {
@@ -2604,30 +2194,17 @@
                     },
                     {
                         "name": "Тюмень",
-                        "count": 8,
+                        "count": 7,
                         "revenue": 0,
                         "by_product": [
                             {
                                 "article": "SF0125",
-                                "count": 6,
+                                "count": 5,
                                 "revenue": 0
                             },
                             {
                                 "article": "SF0250",
                                 "count": 2,
-                                "revenue": 0
-                            }
-                        ],
-                        "source": "fbs"
-                    },
-                    {
-                        "name": "🦊 Fox_КРД",
-                        "count": 3,
-                        "revenue": 0,
-                        "by_product": [
-                            {
-                                "article": "SF0125",
-                                "count": 3,
                                 "revenue": 0
                             }
                         ],
@@ -2658,31 +2235,38 @@
                             }
                         ],
                         "source": "fbs"
+                    },
+                    {
+                        "name": "🦊 Fox_КРД",
+                        "count": 1,
+                        "revenue": 0,
+                        "by_product": [
+                            {
+                                "article": "SF0125",
+                                "count": 1,
+                                "revenue": 0
+                            }
+                        ],
+                        "source": "fbs"
                     }
                 ],
-                "fbs_placed_orders_count": 30,
+                "fbs_placed_orders_count": 22,
                 "fbs_orders_metric": "placed_assembly_tasks",
                 "consumption_by_product_fbs": [
                     {
                         "article": "SF0125",
-                        "count": 27,
+                        "count": 19,
                         "revenue": 0,
                         "by_warehouse": [
                             {
                                 "name": "Москва",
-                                "count": 16,
+                                "count": 11,
                                 "revenue": 0,
                                 "source": "fbs"
                             },
                             {
                                 "name": "Тюмень",
-                                "count": 6,
-                                "revenue": 0,
-                                "source": "fbs"
-                            },
-                            {
-                                "name": "🦊 Fox_КРД",
-                                "count": 3,
+                                "count": 5,
                                 "revenue": 0,
                                 "source": "fbs"
                             },
@@ -2694,6 +2278,12 @@
                             },
                             {
                                 "name": "Тверь",
+                                "count": 1,
+                                "revenue": 0,
+                                "source": "fbs"
+                            },
+                            {
+                                "name": "🦊 Fox_КРД",
                                 "count": 1,
                                 "revenue": 0,
                                 "source": "fbs"
@@ -2727,17 +2317,17 @@
                         ]
                     }
                 ],
-                "redemptions_revenue": 30720.24000000001,
-                "redemptions_count": 45,
+                "redemptions_revenue": 23344.78000000001,
+                "redemptions_count": 33,
                 "consumption_by_product": [
                     {
                         "article": "SF0125",
-                        "count": 28,
+                        "count": 20,
                         "revenue": 0,
                         "by_warehouse": [
                             {
                                 "name": "Склад WB РФ",
-                                "count": 25,
+                                "count": 17,
                                 "revenue": 0,
                                 "source": "fbs"
                             },
@@ -2751,12 +2341,12 @@
                     },
                     {
                         "article": "SF0250",
-                        "count": 8,
+                        "count": 6,
                         "revenue": 0,
                         "by_warehouse": [
                             {
                                 "name": "Склад WB РФ",
-                                "count": 8,
+                                "count": 6,
                                 "revenue": 0,
                                 "source": "fbw"
                             }
@@ -2776,25 +2366,6 @@
                         ]
                     },
                     {
-                        "article": "SF0500",
-                        "count": 2,
-                        "revenue": 0,
-                        "by_warehouse": [
-                            {
-                                "name": "Склад WB РФ",
-                                "count": 1,
-                                "revenue": 0,
-                                "source": "fbs"
-                            },
-                            {
-                                "name": "Склад WB РФ",
-                                "count": 1,
-                                "revenue": 0,
-                                "source": "fbw"
-                            }
-                        ]
-                    },
-                    {
                         "article": "SM0125",
                         "count": 2,
                         "revenue": 0,
@@ -2802,19 +2373,6 @@
                             {
                                 "name": "Склад WB РФ",
                                 "count": 2,
-                                "revenue": 0,
-                                "source": "fbs"
-                            }
-                        ]
-                    },
-                    {
-                        "article": "SM0100",
-                        "count": 1,
-                        "revenue": 0,
-                        "by_warehouse": [
-                            {
-                                "name": "Склад WB РФ",
-                                "count": 1,
                                 "revenue": 0,
                                 "source": "fbs"
                             }
@@ -2832,9 +2390,22 @@
                                 "source": "fbs"
                             }
                         ]
+                    },
+                    {
+                        "article": "SF0500",
+                        "count": 1,
+                        "revenue": 0,
+                        "by_warehouse": [
+                            {
+                                "name": "Склад WB РФ",
+                                "count": 1,
+                                "revenue": 0,
+                                "source": "fbw"
+                            }
+                        ]
                     }
                 ],
-                "consumption_as_of": "2026-12-17T23:24:16.393510"
+                "consumption_as_of": "2026-12-18T04:01:41.659845"
             },
             "ozon": {
                 "revenue": 0,
@@ -2852,24 +2423,24 @@
         },
         "days_7": {
             "wb": {
-                "revenue": 96063.50000000001,
-                "orders_count": 120,
+                "revenue": 85221.5,
+                "orders_count": 106,
                 "sales_by_warehouse": [
                     {
                         "name": "Склад WB РФ",
                         "warehouseType": "Склад продавца",
-                        "count": 86,
-                        "revenue": 63410.549999999996,
+                        "count": 76,
+                        "revenue": 56644.549999999996,
                         "by_product": [
                             {
                                 "article": "SF0125",
-                                "count": 71,
-                                "revenue": 41804.55
+                                "count": 63,
+                                "revenue": 37076.55
                             },
                             {
                                 "article": "SF0250",
-                                "count": 11,
-                                "revenue": 11209
+                                "count": 9,
+                                "revenue": 9171
                             },
                             {
                                 "article": "SM0125",
@@ -2887,13 +2458,13 @@
                     {
                         "name": "Склад WB РФ",
                         "warehouseType": "Склад WB",
-                        "count": 33,
-                        "revenue": 32061,
+                        "count": 29,
+                        "revenue": 27985,
                         "by_product": [
                             {
                                 "article": "SF0250",
-                                "count": 22,
-                                "revenue": 22412
+                                "count": 18,
+                                "revenue": 18336
                             },
                             {
                                 "article": "SF0125",
@@ -2931,13 +2502,13 @@
                 "sales_by_region": [
                     {
                         "name": "Москва",
-                        "count": 19,
-                        "revenue": 16456
+                        "count": 17,
+                        "revenue": 14846
                     },
                     {
                         "name": "Московская область",
-                        "count": 13,
-                        "revenue": 9856
+                        "count": 11,
+                        "revenue": 7818
                     },
                     {
                         "name": "Ленинградская область",
@@ -2945,34 +2516,14 @@
                         "revenue": 5122
                     },
                     {
-                        "name": "Санкт-Петербург",
-                        "count": 6,
-                        "revenue": 3956
-                    },
-                    {
                         "name": "Курганская область",
                         "count": 2,
                         "revenue": 3356
                     },
                     {
-                        "name": "Краснодарский край",
-                        "count": 4,
-                        "revenue": 3220
-                    },
-                    {
-                        "name": "Приморский край",
-                        "count": 4,
-                        "revenue": 3220
-                    },
-                    {
                         "name": "Ростовская область",
                         "count": 4,
                         "revenue": 3220
-                    },
-                    {
-                        "name": "Ставропольский край",
-                        "count": 5,
-                        "revenue": 2988
                     },
                     {
                         "name": "Новосибирская область",
@@ -2985,9 +2536,19 @@
                         "revenue": 2741
                     },
                     {
-                        "name": "Алтайский край",
+                        "name": "Краснодарский край",
                         "count": 3,
                         "revenue": 2629
+                    },
+                    {
+                        "name": "Ставропольский край",
+                        "count": 4,
+                        "revenue": 2397
+                    },
+                    {
+                        "name": "Санкт-Петербург",
+                        "count": 4,
+                        "revenue": 2346
                     },
                     {
                         "name": "Брянская область",
@@ -2995,27 +2556,37 @@
                         "revenue": 2285
                     },
                     {
+                        "name": "Приморский край",
+                        "count": 3,
+                        "revenue": 2201
+                    },
+                    {
                         "name": "Кировская область",
                         "count": 2,
                         "revenue": 2038
                     },
                     {
-                        "name": "Оренбургская область",
+                        "name": "Иркутская область",
                         "count": 3,
-                        "revenue": 1806
+                        "revenue": 1773
+                    },
+                    {
+                        "name": "Тюменская область",
+                        "count": 3,
+                        "revenue": 1773
                     }
                 ],
                 "sales_by_product": [
                     {
                         "article": "SF0125",
-                        "count": 78,
-                        "revenue": 46041.5,
+                        "count": 70,
+                        "revenue": 41313.5,
                         "by_warehouse": [
                             {
                                 "name": "Склад WB РФ",
                                 "warehouseType": "Склад продавца",
-                                "count": 71,
-                                "revenue": 41804.55,
+                                "count": 63,
+                                "revenue": 37076.55,
                                 "source": "fbs"
                             },
                             {
@@ -3036,21 +2607,21 @@
                     },
                     {
                         "article": "SF0250",
-                        "count": 33,
-                        "revenue": 33621,
+                        "count": 27,
+                        "revenue": 27507,
                         "by_warehouse": [
                             {
                                 "name": "Склад WB РФ",
                                 "warehouseType": "Склад WB",
-                                "count": 22,
-                                "revenue": 22412,
+                                "count": 18,
+                                "revenue": 18336,
                                 "source": "fbw"
                             },
                             {
                                 "name": "Склад WB РФ",
                                 "warehouseType": "Склад продавца",
-                                "count": 11,
-                                "revenue": 11209,
+                                "count": 9,
+                                "revenue": 9171,
                                 "source": "fbs"
                             }
                         ]
@@ -3112,39 +2683,39 @@
                         ]
                     }
                 ],
-                "revenue_fbs": 63410.549999999996,
+                "revenue_fbs": 56644.549999999996,
                 "revenue_unknown_source": 0,
-                "revenue_marketplace": 32652.95000000002,
-                "orders_count_fbs": 86,
+                "revenue_marketplace": 28576.950000000004,
+                "orders_count_fbs": 76,
                 "orders_count_unknown_source": 0,
-                "orders_count_marketplace": 34,
+                "orders_count_marketplace": 30,
                 "orders_by_product_fbs": [
                     {
                         "article": "SF0125",
-                        "count": 81,
+                        "count": 71,
                         "revenue": 0,
                         "by_warehouse": [
                             {
                                 "name": "Москва",
-                                "count": 43,
+                                "count": 38,
                                 "revenue": 0,
                                 "source": "fbs"
                             },
                             {
                                 "name": "Тюмень",
-                                "count": 21,
+                                "count": 19,
                                 "revenue": 0,
                                 "source": "fbs"
                             },
                             {
                                 "name": "🦊 Fox_КРД",
-                                "count": 9,
+                                "count": 7,
                                 "revenue": 0,
                                 "source": "fbs"
                             },
                             {
                                 "name": "🦊 Fox_Ростов",
-                                "count": 5,
+                                "count": 4,
                                 "revenue": 0,
                                 "source": "fbs"
                             },
@@ -3164,12 +2735,12 @@
                     },
                     {
                         "article": "SF0250",
-                        "count": 11,
+                        "count": 9,
                         "revenue": 0,
                         "by_warehouse": [
                             {
                                 "name": "Тюмень",
-                                "count": 11,
+                                "count": 9,
                                 "revenue": 0,
                                 "source": "fbs"
                             }
@@ -3205,12 +2776,12 @@
                 "orders_by_warehouse_fbs": [
                     {
                         "name": "Москва",
-                        "count": 46,
+                        "count": 41,
                         "revenue": 0,
                         "by_product": [
                             {
                                 "article": "SF0125",
-                                "count": 43,
+                                "count": 38,
                                 "revenue": 0
                             },
                             {
@@ -3223,17 +2794,17 @@
                     },
                     {
                         "name": "Тюмень",
-                        "count": 33,
+                        "count": 29,
                         "revenue": 0,
                         "by_product": [
                             {
                                 "article": "SF0125",
-                                "count": 21,
+                                "count": 19,
                                 "revenue": 0
                             },
                             {
                                 "article": "SF0250",
-                                "count": 11,
+                                "count": 9,
                                 "revenue": 0
                             },
                             {
@@ -3246,12 +2817,12 @@
                     },
                     {
                         "name": "🦊 Fox_КРД",
-                        "count": 9,
+                        "count": 7,
                         "revenue": 0,
                         "by_product": [
                             {
                                 "article": "SF0125",
-                                "count": 9,
+                                "count": 7,
                                 "revenue": 0
                             }
                         ],
@@ -3259,12 +2830,12 @@
                     },
                     {
                         "name": "🦊 Fox_Ростов",
-                        "count": 5,
+                        "count": 4,
                         "revenue": 0,
                         "by_product": [
                             {
                                 "article": "SF0125",
-                                "count": 5,
+                                "count": 4,
                                 "revenue": 0
                             }
                         ],
@@ -3297,35 +2868,35 @@
                         "source": "fbs"
                     }
                 ],
-                "fbs_placed_orders_count": 96,
+                "fbs_placed_orders_count": 84,
                 "fbs_orders_metric": "placed_assembly_tasks",
                 "consumption_by_product_fbs": [
                     {
                         "article": "SF0125",
-                        "count": 81,
+                        "count": 71,
                         "revenue": 0,
                         "by_warehouse": [
                             {
                                 "name": "Москва",
-                                "count": 43,
+                                "count": 38,
                                 "revenue": 0,
                                 "source": "fbs"
                             },
                             {
                                 "name": "Тюмень",
-                                "count": 21,
+                                "count": 19,
                                 "revenue": 0,
                                 "source": "fbs"
                             },
                             {
                                 "name": "🦊 Fox_КРД",
-                                "count": 9,
+                                "count": 7,
                                 "revenue": 0,
                                 "source": "fbs"
                             },
                             {
                                 "name": "🦊 Fox_Ростов",
-                                "count": 5,
+                                "count": 4,
                                 "revenue": 0,
                                 "source": "fbs"
                             },
@@ -3345,12 +2916,12 @@
                     },
                     {
                         "article": "SF0250",
-                        "count": 11,
+                        "count": 9,
                         "revenue": 0,
                         "by_warehouse": [
                             {
                                 "name": "Тюмень",
-                                "count": 11,
+                                "count": 9,
                                 "revenue": 0,
                                 "source": "fbs"
                             }
@@ -3383,17 +2954,17 @@
                         ]
                     }
                 ],
-                "redemptions_revenue": 62793.35999999996,
-                "redemptions_count": 94,
+                "redemptions_revenue": 55861.429999999964,
+                "redemptions_count": 82,
                 "consumption_by_product": [
                     {
                         "article": "SF0125",
-                        "count": 54,
+                        "count": 47,
                         "revenue": 0,
                         "by_warehouse": [
                             {
                                 "name": "Склад WB РФ",
-                                "count": 51,
+                                "count": 44,
                                 "revenue": 0,
                                 "source": "fbs"
                             },
@@ -3407,20 +2978,20 @@
                     },
                     {
                         "article": "SF0250",
-                        "count": 30,
+                        "count": 25,
                         "revenue": 0,
                         "by_warehouse": [
                             {
                                 "name": "Склад WB РФ",
-                                "count": 20,
+                                "count": 7,
                                 "revenue": 0,
-                                "source": "fbw"
+                                "source": "fbs"
                             },
                             {
                                 "name": "Склад WB РФ",
-                                "count": 10,
+                                "count": 18,
                                 "revenue": 0,
-                                "source": "fbs"
+                                "source": "fbw"
                             }
                         ]
                     },
@@ -3496,7 +3067,7 @@
                         ]
                     }
                 ],
-                "consumption_as_of": "2026-12-17T23:24:16.393510"
+                "consumption_as_of": "2026-12-18T04:01:41.659845"
             },
             "ozon": {
                 "revenue": 0,
@@ -3514,24 +3085,24 @@
         },
         "days_30": {
             "wb": {
-                "revenue": 457531.88,
-                "orders_count": 491,
+                "revenue": 439047.49,
+                "orders_count": 476,
                 "sales_by_warehouse": [
                     {
                         "name": "Склад WB РФ",
                         "warehouseType": "Склад продавца",
-                        "count": 322,
-                        "revenue": 294697.25000000006,
+                        "count": 315,
+                        "revenue": 283369.25,
                         "by_product": [
                             {
                                 "article": "SF0125",
-                                "count": 210,
-                                "revenue": 126495.66000000002
+                                "count": 207,
+                                "revenue": 124641.66000000002
                             },
                             {
                                 "article": "SF0250",
-                                "count": 80,
-                                "revenue": 81520.59
+                                "count": 79,
+                                "revenue": 80501.59
                             },
                             {
                                 "article": "SM0100",
@@ -3539,19 +3110,19 @@
                                 "revenue": 7600
                             },
                             {
-                                "article": "SM0125",
-                                "count": 7,
-                                "revenue": 16358
+                                "article": "SF0500",
+                                "count": 6,
+                                "revenue": 14454
                             },
                             {
-                                "article": "SF0500",
-                                "count": 7,
-                                "revenue": 16883
+                                "article": "SM0125",
+                                "count": 6,
+                                "revenue": 13983
                             },
                             {
                                 "article": "SM0250",
-                                "count": 5,
-                                "revenue": 18092
+                                "count": 4,
+                                "revenue": 14441
                             },
                             {
                                 "article": "SF2500",
@@ -3574,23 +3145,23 @@
                     {
                         "name": "Склад WB РФ",
                         "warehouseType": "Склад WB",
-                        "count": 167,
-                        "revenue": 161223.46,
+                        "count": 159,
+                        "revenue": 154067.07,
                         "by_product": [
                             {
                                 "article": "SF0250",
-                                "count": 95,
-                                "revenue": 96799
+                                "count": 94,
+                                "revenue": 95780
                             },
                             {
                                 "article": "SF0125",
-                                "count": 52,
-                                "revenue": 32019.68
+                                "count": 46,
+                                "revenue": 28311.29
                             },
                             {
                                 "article": "SF0500",
-                                "count": 12,
-                                "revenue": 28980.78
+                                "count": 11,
+                                "revenue": 26551.78
                             },
                             {
                                 "article": "SFS050",
@@ -3632,18 +3203,13 @@
                 "sales_by_region": [
                     {
                         "name": "Москва",
-                        "count": 75,
-                        "revenue": 76047
+                        "count": 71,
+                        "revenue": 73174
                     },
                     {
                         "name": "Московская область",
-                        "count": 76,
-                        "revenue": 69261
-                    },
-                    {
-                        "name": "Краснодарский край",
-                        "count": 28,
-                        "revenue": 28285
+                        "count": 75,
+                        "revenue": 66832
                     },
                     {
                         "name": "Санкт-Петербург",
@@ -3651,9 +3217,14 @@
                         "revenue": 24713
                     },
                     {
+                        "name": "Краснодарский край",
+                        "count": 26,
+                        "revenue": 23615
+                    },
+                    {
                         "name": "Ростовская область",
-                        "count": 17,
-                        "revenue": 13786
+                        "count": 16,
+                        "revenue": 13168
                     },
                     {
                         "name": "Свердловская область",
@@ -3669,11 +3240,6 @@
                         "name": "Челябинская область",
                         "count": 10,
                         "revenue": 9797
-                    },
-                    {
-                        "name": "Нижегородская область",
-                        "count": 11,
-                        "revenue": 9785
                     },
                     {
                         "name": "Иркутская область",
@@ -3696,6 +3262,11 @@
                         "revenue": 6853
                     },
                     {
+                        "name": "Нижегородская область",
+                        "count": 9,
+                        "revenue": 6738
+                    },
+                    {
                         "name": "Республика Дагестан",
                         "count": 7,
                         "revenue": 6407
@@ -3709,21 +3280,21 @@
                 "sales_by_product": [
                     {
                         "article": "SF0250",
-                        "count": 176,
-                        "revenue": 179338.81,
+                        "count": 174,
+                        "revenue": 177300.81,
                         "by_warehouse": [
                             {
                                 "name": "Склад WB РФ",
                                 "warehouseType": "Склад WB",
-                                "count": 95,
-                                "revenue": 96799,
+                                "count": 94,
+                                "revenue": 95780,
                                 "source": "fbw"
                             },
                             {
                                 "name": "Склад WB РФ",
                                 "warehouseType": "Склад продавца",
-                                "count": 80,
-                                "revenue": 81520.59,
+                                "count": 79,
+                                "revenue": 80501.59,
                                 "source": "fbs"
                             },
                             {
@@ -3737,21 +3308,21 @@
                     },
                     {
                         "article": "SF0125",
-                        "count": 263,
-                        "revenue": 159107.28999999998,
+                        "count": 254,
+                        "revenue": 153544.9,
                         "by_warehouse": [
                             {
                                 "name": "Склад WB РФ",
                                 "warehouseType": "Склад продавца",
-                                "count": 210,
-                                "revenue": 126495.66000000002,
+                                "count": 207,
+                                "revenue": 124641.66000000002,
                                 "source": "fbs"
                             },
                             {
                                 "name": "Склад WB РФ",
                                 "warehouseType": "Склад WB",
-                                "count": 52,
-                                "revenue": 32019.68,
+                                "count": 46,
+                                "revenue": 28311.29,
                                 "source": "fbw"
                             },
                             {
@@ -3765,35 +3336,21 @@
                     },
                     {
                         "article": "SF0500",
-                        "count": 19,
-                        "revenue": 45863.78,
+                        "count": 17,
+                        "revenue": 41005.78,
                         "by_warehouse": [
                             {
                                 "name": "Склад WB РФ",
                                 "warehouseType": "Склад WB",
-                                "count": 12,
-                                "revenue": 28980.78,
+                                "count": 11,
+                                "revenue": 26551.78,
                                 "source": "fbw"
                             },
                             {
                                 "name": "Склад WB РФ",
                                 "warehouseType": "Склад продавца",
-                                "count": 7,
-                                "revenue": 16883,
-                                "source": "fbs"
-                            }
-                        ]
-                    },
-                    {
-                        "article": "SM0250",
-                        "count": 5,
-                        "revenue": 18092,
-                        "by_warehouse": [
-                            {
-                                "name": "Склад WB РФ",
-                                "warehouseType": "Склад продавца",
-                                "count": 5,
-                                "revenue": 18092,
+                                "count": 6,
+                                "revenue": 14454,
                                 "source": "fbs"
                             }
                         ]
@@ -3813,15 +3370,29 @@
                         ]
                     },
                     {
-                        "article": "SM0125",
-                        "count": 7,
-                        "revenue": 16358,
+                        "article": "SM0250",
+                        "count": 4,
+                        "revenue": 14441,
                         "by_warehouse": [
                             {
                                 "name": "Склад WB РФ",
                                 "warehouseType": "Склад продавца",
-                                "count": 7,
-                                "revenue": 16358,
+                                "count": 4,
+                                "revenue": 14441,
+                                "source": "fbs"
+                            }
+                        ]
+                    },
+                    {
+                        "article": "SM0125",
+                        "count": 6,
+                        "revenue": 13983,
+                        "by_warehouse": [
+                            {
+                                "name": "Склад WB РФ",
+                                "warehouseType": "Склад продавца",
+                                "count": 6,
+                                "revenue": 13983,
                                 "source": "fbs"
                             }
                         ]
@@ -3876,21 +3447,21 @@
                         ]
                     }
                 ],
-                "revenue_fbs": 294697.25000000006,
+                "revenue_fbs": 283369.25,
                 "revenue_unknown_source": 0,
-                "revenue_marketplace": 162834.62999999995,
-                "orders_count_fbs": 322,
+                "revenue_marketplace": 155678.24,
+                "orders_count_fbs": 315,
                 "orders_count_unknown_source": 0,
-                "orders_count_marketplace": 169,
+                "orders_count_marketplace": 161,
                 "orders_by_product_fbs": [
                     {
                         "article": "SF0125",
-                        "count": 221,
+                        "count": 218,
                         "revenue": 0,
                         "by_warehouse": [
                             {
                                 "name": "Москва",
-                                "count": 116,
+                                "count": 114,
                                 "revenue": 0,
                                 "source": "fbs"
                             },
@@ -3908,7 +3479,7 @@
                             },
                             {
                                 "name": "🦊 Fox_Ростов",
-                                "count": 17,
+                                "count": 16,
                                 "revenue": 0,
                                 "source": "fbs"
                             },
@@ -3928,7 +3499,7 @@
                     },
                     {
                         "article": "SF0250",
-                        "count": 80,
+                        "count": 79,
                         "revenue": 0,
                         "by_warehouse": [
                             {
@@ -3954,28 +3525,22 @@
                                 "count": 2,
                                 "revenue": 0,
                                 "source": "fbs"
-                            },
-                            {
-                                "name": "🦊 Fox_КРД",
-                                "count": 1,
-                                "revenue": 0,
-                                "source": "fbs"
                             }
                         ]
                     },
                     {
                         "article": "SF0500",
-                        "count": 8,
+                        "count": 7,
                         "revenue": 0,
                         "by_warehouse": [
                             {
-                                "name": "Москва",
-                                "count": 3,
+                                "name": "🦊 Fox_КРД",
+                                "count": 2,
                                 "revenue": 0,
                                 "source": "fbs"
                             },
                             {
-                                "name": "🦊 Fox_КРД",
+                                "name": "Москва",
                                 "count": 2,
                                 "revenue": 0,
                                 "source": "fbs"
@@ -3995,26 +3560,13 @@
                         ]
                     },
                     {
-                        "article": "SM0100",
-                        "count": 8,
-                        "revenue": 0,
-                        "by_warehouse": [
-                            {
-                                "name": "Тюмень",
-                                "count": 8,
-                                "revenue": 0,
-                                "source": "fbs"
-                            }
-                        ]
-                    },
-                    {
                         "article": "SM0125",
-                        "count": 7,
+                        "count": 6,
                         "revenue": 0,
                         "by_warehouse": [
                             {
                                 "name": "Москва",
-                                "count": 7,
+                                "count": 6,
                                 "revenue": 0,
                                 "source": "fbs"
                             }
@@ -4022,12 +3574,25 @@
                     },
                     {
                         "article": "SM0250",
-                        "count": 5,
+                        "count": 4,
                         "revenue": 0,
                         "by_warehouse": [
                             {
                                 "name": "Тюмень",
-                                "count": 5,
+                                "count": 4,
+                                "revenue": 0,
+                                "source": "fbs"
+                            }
+                        ]
+                    },
+                    {
+                        "article": "SM0100",
+                        "count": 3,
+                        "revenue": 0,
+                        "by_warehouse": [
+                            {
+                                "name": "Тюмень",
+                                "count": 3,
                                 "revenue": 0,
                                 "source": "fbs"
                             }
@@ -4076,12 +3641,12 @@
                 "orders_by_warehouse_fbs": [
                     {
                         "name": "Москва",
-                        "count": 158,
+                        "count": 154,
                         "revenue": 0,
                         "by_product": [
                             {
                                 "article": "SF0125",
-                                "count": 116,
+                                "count": 114,
                                 "revenue": 0
                             },
                             {
@@ -4091,12 +3656,12 @@
                             },
                             {
                                 "article": "SF0500",
-                                "count": 3,
+                                "count": 2,
                                 "revenue": 0
                             },
                             {
                                 "article": "SM0125",
-                                "count": 7,
+                                "count": 6,
                                 "revenue": 0
                             }
                         ],
@@ -4104,7 +3669,7 @@
                     },
                     {
                         "name": "Тюмень",
-                        "count": 112,
+                        "count": 106,
                         "revenue": 0,
                         "by_product": [
                             {
@@ -4123,13 +3688,13 @@
                                 "revenue": 0
                             },
                             {
-                                "article": "SM0100",
-                                "count": 8,
+                                "article": "SM0250",
+                                "count": 4,
                                 "revenue": 0
                             },
                             {
-                                "article": "SM0250",
-                                "count": 5,
+                                "article": "SM0100",
+                                "count": 3,
                                 "revenue": 0
                             },
                             {
@@ -4147,17 +3712,12 @@
                     },
                     {
                         "name": "🦊 Fox_КРД",
-                        "count": 28,
+                        "count": 27,
                         "revenue": 0,
                         "by_product": [
                             {
                                 "article": "SF0125",
                                 "count": 24,
-                                "revenue": 0
-                            },
-                            {
-                                "article": "SF0250",
-                                "count": 1,
                                 "revenue": 0
                             },
                             {
@@ -4175,12 +3735,12 @@
                     },
                     {
                         "name": "🦊 Fox_Ростов",
-                        "count": 27,
+                        "count": 26,
                         "revenue": 0,
                         "by_product": [
                             {
                                 "article": "SF0125",
-                                "count": 17,
+                                "count": 16,
                                 "revenue": 0
                             },
                             {
@@ -4228,17 +3788,17 @@
                         "source": "fbs"
                     }
                 ],
-                "fbs_placed_orders_count": 334,
+                "fbs_placed_orders_count": 322,
                 "fbs_orders_metric": "placed_assembly_tasks",
                 "consumption_by_product_fbs": [
                     {
                         "article": "SF0125",
-                        "count": 221,
+                        "count": 218,
                         "revenue": 0,
                         "by_warehouse": [
                             {
                                 "name": "Москва",
-                                "count": 116,
+                                "count": 114,
                                 "revenue": 0,
                                 "source": "fbs"
                             },
@@ -4256,7 +3816,7 @@
                             },
                             {
                                 "name": "🦊 Fox_Ростов",
-                                "count": 17,
+                                "count": 16,
                                 "revenue": 0,
                                 "source": "fbs"
                             },
@@ -4276,7 +3836,7 @@
                     },
                     {
                         "article": "SF0250",
-                        "count": 80,
+                        "count": 79,
                         "revenue": 0,
                         "by_warehouse": [
                             {
@@ -4302,28 +3862,22 @@
                                 "count": 2,
                                 "revenue": 0,
                                 "source": "fbs"
-                            },
-                            {
-                                "name": "🦊 Fox_КРД",
-                                "count": 1,
-                                "revenue": 0,
-                                "source": "fbs"
                             }
                         ]
                     },
                     {
                         "article": "SF0500",
-                        "count": 8,
+                        "count": 7,
                         "revenue": 0,
                         "by_warehouse": [
                             {
-                                "name": "Москва",
-                                "count": 3,
+                                "name": "🦊 Fox_КРД",
+                                "count": 2,
                                 "revenue": 0,
                                 "source": "fbs"
                             },
                             {
-                                "name": "🦊 Fox_КРД",
+                                "name": "Москва",
                                 "count": 2,
                                 "revenue": 0,
                                 "source": "fbs"
@@ -4343,26 +3897,13 @@
                         ]
                     },
                     {
-                        "article": "SM0100",
-                        "count": 8,
-                        "revenue": 0,
-                        "by_warehouse": [
-                            {
-                                "name": "Тюмень",
-                                "count": 8,
-                                "revenue": 0,
-                                "source": "fbs"
-                            }
-                        ]
-                    },
-                    {
                         "article": "SM0125",
-                        "count": 7,
+                        "count": 6,
                         "revenue": 0,
                         "by_warehouse": [
                             {
                                 "name": "Москва",
-                                "count": 7,
+                                "count": 6,
                                 "revenue": 0,
                                 "source": "fbs"
                             }
@@ -4370,12 +3911,25 @@
                     },
                     {
                         "article": "SM0250",
-                        "count": 5,
+                        "count": 4,
                         "revenue": 0,
                         "by_warehouse": [
                             {
                                 "name": "Тюмень",
-                                "count": 5,
+                                "count": 4,
+                                "revenue": 0,
+                                "source": "fbs"
+                            }
+                        ]
+                    },
+                    {
+                        "article": "SM0100",
+                        "count": 3,
+                        "revenue": 0,
+                        "by_warehouse": [
+                            {
+                                "name": "Тюмень",
+                                "count": 3,
                                 "revenue": 0,
                                 "source": "fbs"
                             }
@@ -4421,23 +3975,23 @@
                         ]
                     }
                 ],
-                "redemptions_revenue": 302576.64000000013,
-                "redemptions_count": 446,
+                "redemptions_revenue": 286198.98999999993,
+                "redemptions_count": 425,
                 "consumption_by_product": [
                     {
                         "article": "SF0125",
-                        "count": 230,
+                        "count": 217,
                         "revenue": 0,
                         "by_warehouse": [
                             {
                                 "name": "Склад WB РФ",
-                                "count": 168,
+                                "count": 159,
                                 "revenue": 0,
                                 "source": "fbs"
                             },
                             {
                                 "name": "Склад WB РФ",
-                                "count": 62,
+                                "count": 58,
                                 "revenue": 0,
                                 "source": "fbw"
                             }
@@ -4445,18 +3999,18 @@
                     },
                     {
                         "article": "SF0250",
-                        "count": 165,
+                        "count": 159,
                         "revenue": 0,
                         "by_warehouse": [
                             {
                                 "name": "Склад WB РФ",
-                                "count": 85,
+                                "count": 81,
                                 "revenue": 0,
                                 "source": "fbs"
                             },
                             {
                                 "name": "Склад WB РФ",
-                                "count": 80,
+                                "count": 78,
                                 "revenue": 0,
                                 "source": "fbw"
                             }
@@ -4528,31 +4082,12 @@
                     },
                     {
                         "article": "SM0250",
-                        "count": 4,
+                        "count": 3,
                         "revenue": 0,
                         "by_warehouse": [
                             {
                                 "name": "Склад WB РФ",
-                                "count": 4,
-                                "revenue": 0,
-                                "source": "fbs"
-                            }
-                        ]
-                    },
-                    {
-                        "article": "SF2500",
-                        "count": 2,
-                        "revenue": 0,
-                        "by_warehouse": [
-                            {
-                                "name": "Склад WB РФ",
-                                "count": 1,
-                                "revenue": 0,
-                                "source": "fbw"
-                            },
-                            {
-                                "name": "Склад WB РФ",
-                                "count": 1,
+                                "count": 3,
                                 "revenue": 0,
                                 "source": "fbs"
                             }
@@ -4570,9 +4105,22 @@
                                 "source": "fbs"
                             }
                         ]
+                    },
+                    {
+                        "article": "SF2500",
+                        "count": 1,
+                        "revenue": 0,
+                        "by_warehouse": [
+                            {
+                                "name": "Склад WB РФ",
+                                "count": 1,
+                                "revenue": 0,
+                                "source": "fbs"
+                            }
+                        ]
                     }
                 ],
-                "consumption_as_of": "2026-12-17T23:24:16.393510"
+                "consumption_as_of": "2026-12-18T04:01:41.659845"
             },
             "ozon": {
                 "revenue": 0,
